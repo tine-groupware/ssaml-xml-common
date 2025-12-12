@@ -3,10 +3,6 @@
 name: CI
 
 on:  # yamllint disable-line rule:truthy
-  push:
-    branches: ['**']
-    paths-ignore:
-      - '**.md'
   pull_request:
     branches: [master, release-*]
     paths-ignore:
